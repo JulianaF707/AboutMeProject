@@ -4,10 +4,9 @@ struct ContentView: View {
     var body: some View {
         ZStack {
             Color.purple.opacity(0.3)
-                
                 .ignoresSafeArea()
             VStack {
-                Text("Juliana Fuchs")
+                Text("🪷 Juliana Fuchs 🪷")
                     .fontWeight(.bold)
                     .fontWidth(.expanded)
                 Spacer()
